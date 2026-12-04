@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "version": "0.11.6",
+  "tag": "v0.11.6",
+  "channel": "beta",
+  "appimage": {
+    "filename": "KeebartStudio-0.11.6-linux-x86_64.AppImage",
+    "sha256": "20e7403a277352605373c615596c4bedf8963103a5ba53a884c23d271d4c7be5",
+    "sri": "sha256-IOdAOidzUmBTc8YVWWxL7fiWMQOlulOohMI9Jx1Me+U="
+  },
+  "deb": {
+    "filename": "KeebartStudio-0.11.6-linux-x86_64.deb",
+    "sha256": "c8512f82ab6b7e058984090083043accd394bb7f9593ac43b6d508e81e7d36d3",
+    "sri": "sha256-yFEvgqtrfgWJhAkAgwQ6zNOUu3+Vk6xDttUI6B59NtM="
+  },
+  "rpm": {
+    "filename": "KeebartStudio-0.11.6-linux-x86_64.rpm",
+    "sha256": "e96fa591913a9698c66ce56bbd66a805a483b879a3087c6838f7e99bf35d4ade",
+    "sri": "sha256-6W+lkZE6lpjGbOVrvWaoBaSDuHmjCHxoOPfpm/NdSt4="
+  }
+}

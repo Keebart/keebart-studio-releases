@@ -1,0 +1,24 @@
+pkgbase = keebart-studio-bin
+	pkgdesc = Configure your Keebart keyboard
+	pkgver = 0.11.6
+	pkgrel = 1
+	url = https://www.keebart.com/studio
+	install = keebart-studio.install
+	arch = x86_64
+	license = custom
+	depends = glibc>=2.35
+	depends = systemd-libs
+	depends = libxkbcommon
+	depends = libglvnd
+	depends = libx11
+	depends = libxcb
+	depends = wayland
+	depends = xdg-utils
+	provides = keebart-studio
+	conflicts = keebart-studio
+	options = !strip
+	options = !debug
+	source = https://github.com/Keebart/keebart-studio-releases/releases/download/v0.11.6/KeebartStudio-0.11.6-linux-x86_64.deb
+	sha256sums = c8512f82ab6b7e058984090083043accd394bb7f9593ac43b6d508e81e7d36d3
+
+pkgname = keebart-studio-bin

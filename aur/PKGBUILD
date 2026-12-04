@@ -1,0 +1,33 @@
+# Maintainer: Keebart <info@keebart.com>
+pkgname=keebart-studio-bin
+pkgver=0.11.6
+pkgrel=1
+pkgdesc="Configure your Keebart keyboard"
+arch=('x86_64')
+url="https://www.keebart.com/studio"
+license=('custom')
+depends=(
+  'glibc>=2.35'
+  'systemd-libs'
+  'libxkbcommon'
+  'libglvnd'
+  'libx11'
+  'libxcb'
+  'wayland'
+  'xdg-utils'
+)
+provides=('keebart-studio')
+conflicts=('keebart-studio')
+install=keebart-studio.install
+options=('!strip' '!debug')
+source=("https://github.com/Keebart/keebart-studio-releases/releases/download/v0.11.6/KeebartStudio-0.11.6-linux-x86_64.deb")
+sha256sums=('c8512f82ab6b7e058984090083043accd394bb7f9593ac43b6d508e81e7d36d3')
+
+package() {
+  bsdtar -xf "${srcdir}/data.tar."* -C "${pkgdir}"
+  chmod 0755 "${pkgdir}/usr/bin/keebart-studio"
+  install -dm755 "${pkgdir}/usr/share/licenses/${pkgname}"
+  if [ -f "${pkgdir}/usr/share/doc/keebart-studio/NOTICE.md" ]; then
+    ln -sf "/usr/share/doc/keebart-studio/NOTICE.md" "${pkgdir}/usr/share/licenses/${pkgname}/NOTICE.md"
+  fi
+}
