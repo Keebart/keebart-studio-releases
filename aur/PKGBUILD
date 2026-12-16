@@ -1,6 +1,6 @@
 # Maintainer: Keebart <info@keebart.com>
 pkgname=keebart-studio-bin
-pkgver=0.14.2
+pkgver=0.14.3
 pkgrel=1
 pkgdesc="Configure your Keebart keyboard"
 arch=('x86_64')
@@ -20,8 +20,8 @@ provides=('keebart-studio')
 conflicts=('keebart-studio')
 install=keebart-studio.install
 options=('!strip' '!debug')
-source=("https://github.com/Keebart/keebart-studio-releases/releases/download/v0.14.2/KeebartStudio-0.14.2-linux-x86_64.deb")
-sha256sums=('c8d412223115e197dea126af13c957adb84299f6201f8ba97550f32460f2bb05')
+source=("https://github.com/Keebart/keebart-studio-releases/releases/download/v0.14.3/KeebartStudio-0.14.3-linux-x86_64.deb")
+sha256sums=('cd8fd2cd026a59242efb8e1bfff852511799b9dc1b1ef6c11da76f5b12a4fac2')
 
 package() {
   bsdtar -xf "${srcdir}/data.tar."* -C "${pkgdir}"
