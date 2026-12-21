@@ -1,21 +1,21 @@
 {
   "schema": 1,
-  "version": "0.14.8",
-  "tag": "v0.14.8",
+  "version": "0.15.0",
+  "tag": "v0.15.0",
   "channel": "beta",
   "appimage": {
-    "filename": "KeebartStudio-0.14.8-linux-x86_64.AppImage",
-    "sha256": "aedd5ea2c42d6d6919d57da42623ff1fe3a953e1210b9ce0163937205c61d77f",
-    "sri": "sha256-rt1eosQtbWkZ1X2kJiP/H+OpU+EhC5zgFjk3IFxh138="
+    "filename": "KeebartStudio-0.15.0-linux-x86_64.AppImage",
+    "sha256": "595be2cdc85ef1908d63c2041adcb43d19249b56185cce2fb48bdc18e9f40306",
+    "sri": "sha256-WVvizche8ZCNY8IEGty0PRkkm1YYXM4vtIvcGOn0AwY="
   },
   "deb": {
-    "filename": "KeebartStudio-0.14.8-linux-x86_64.deb",
-    "sha256": "1bbe36541bdd06e00cdd7831c4ea1809da74f9c64c7338c1a8b94338def651d1",
-    "sri": "sha256-G742VBvdBuAM3XgxxOoYCdp0+cZMczjBqLlDON72UdE="
+    "filename": "KeebartStudio-0.15.0-linux-x86_64.deb",
+    "sha256": "ebe5c3ee7093f001a63d50eb1c143696fc8864eab0517240ad0ccdda66672e19",
+    "sri": "sha256-6+XD7nCT8AGmPVDrHBQ2lvyIZOqwUXJArQzN2mZnLhk="
   },
   "rpm": {
-    "filename": "KeebartStudio-0.14.8-linux-x86_64.rpm",
-    "sha256": "15073968e65b5ffc175ab7ebaa7eaa960fffb5ca8ab11e65ee40caaf7995d407",
-    "sri": "sha256-FQc5aOZbX/wXWrfrqn6qlg//tcqKsR5l7kDKr3mV1Ac="
+    "filename": "KeebartStudio-0.15.0-linux-x86_64.rpm",
+    "sha256": "113d6837ac9cc1a6a50b0579aca3b25f50a69dba2991996d5ca8310d27fcbff3",
+    "sri": "sha256-ET1oN6ycwaalCwV5rKOyX1CmnbopkZltXKgxDSf8v/M="
   }
 }
