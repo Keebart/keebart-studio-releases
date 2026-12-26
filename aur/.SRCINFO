@@ -1,6 +1,6 @@
 pkgbase = keebart-studio-bin
 	pkgdesc = Configure your Keebart keyboard
-	pkgver = 0.15.5
+	pkgver = 0.15.6
 	pkgrel = 1
 	url = https://www.keebart.com/studio
 	install = keebart-studio.install
@@ -18,7 +18,7 @@ pkgbase = keebart-studio-bin
 	conflicts = keebart-studio
 	options = !strip
 	options = !debug
-	source = https://github.com/Keebart/keebart-studio-releases/releases/download/v0.15.5/KeebartStudio-0.15.5-linux-x86_64.deb
-	sha256sums = 42bcd027314bafbc9ba52f488f8f899e73ddc05c66ac70c867a3627791819eeb
+	source = https://github.com/Keebart/keebart-studio-releases/releases/download/v0.15.6/KeebartStudio-0.15.6-linux-x86_64.deb
+	sha256sums = 23b333136ef7bf3494b44a2b7b32e8833caeb7b93bc37ca36bceb302d924f26f
 
 pkgname = keebart-studio-bin
